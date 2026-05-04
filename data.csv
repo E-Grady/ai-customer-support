@@ -1,0 +1,11 @@
+text,label
+Saya tidak bisa login akun saya,akun
+Akun saya terkunci,akun
+Lupa password akun,akun
+Pembayaran saya gagal,billing
+Tagihan saya tidak sesuai,billing
+Saya sudah bayar tapi belum masuk,billing
+Aplikasi error saat dibuka,teknis
+Aplikasi sering crash,teknis
+Internet sangat lambat,teknis
+Tidak bisa akses fitur tertentu,teknis
