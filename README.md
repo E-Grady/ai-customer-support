@@ -33,7 +33,7 @@ pip install -r requirements.txt
 # ▶️ Menjalankan API
 
 ```powershell
-uvicorn app:app --reload
+uvicorn app.app:app --reload
 ```
 
 Buka di browser:
